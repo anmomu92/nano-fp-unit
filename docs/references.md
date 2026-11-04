@@ -1,0 +1,2 @@
+- A Tutorial on Built-In Self-Test. Part2: Principles - Vishwani D.agrawal, Charles R. Kime, Kewal K. Saluja
+- A Tutorial on Built-In Self-Test. Part2: Applications - Vishwani D.agrawal, Charles R. Kime, Kewal K. Saluja
